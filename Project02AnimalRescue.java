@@ -30,5 +30,18 @@ public class Project02AnimalRescue {
 		
 		System.out.println("End of program");
 	}
-
+        // Helper method to read file and populate rescue center
+	public static void readAndAnalyze(String fileName, RescueCenter rescue, String outputFile) { 
+		try { 
+			File f = new File(fileName);
+			Scanner fileScan = new Scanner(f);
+			
+			while (fileScan.hasNext()) {
+				String name = fileScan.next();
+				String species = fileScan.next();
+				double weight = fileScan.nextDouble();
+				double dailyFood = fileScan.nextDouble();
+			}
+		}
+	}
 }
